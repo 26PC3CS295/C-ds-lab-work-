@@ -1,0 +1,18 @@
+
+#include <stdio.h>
+
+int main()
+{
+    printf("PRAGATI");
+    printf("%d", 100);
+    printf("%f", 9.90);
+    printf("%c", 'A');
+    printf("%d %d %c", 10, 78, 'g');
+    printf("NUMBER IS: %d", 89);
+    printf("A+B*(-D)");
+    printf("%d", 2+3+5);
+    printf("PRAGATI \b\b\r UNIVERSITY");
+
+    return 0;
+}
+
