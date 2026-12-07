@@ -1,0 +1,17 @@
+#include <stdio.h>
+main()
+{
+    int nt, i;
+    clrscr();
+    printf("enter number of term");
+    scanf("%d", &nt);
+    for (i = 0; i <= nt; i++)
+        printf("%d", fib(i));
+}
+fib(j)
+{
+    if (j <= 1)
+        return j;
+    else
+        return fib(j-1) + fib(j-2);
+}
