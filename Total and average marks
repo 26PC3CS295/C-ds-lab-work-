@@ -1,0 +1,20 @@
+#include <stdio.h>
+#include <conio.h>
+
+void main()
+{
+    clrscr();
+
+    int m1, m2, m3, tot;
+    float avg;
+
+    printf("Enter marks of three subjects");
+    scanf("%d%d%d", &m1, &m2, &m3);
+
+    tot = m1 + m2 + m3;
+    avg = tot / 3;
+
+    printf("Total value is : %d\n Average val is : %f", tot, avg);
+
+    getch();
+}
